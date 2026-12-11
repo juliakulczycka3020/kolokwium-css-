@@ -1,0 +1,181 @@
+/* USTAWIENIA OGÓLNE */
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+html {
+   scroll-behavior: smooth;
+}
+body {
+   font-family: 'Montserrat', sans-serif;
+   color: #333;
+}
+.container {
+   width: 85%;
+   max-width: 1200px;
+   margin: 0 auto;
+}
+
+/* MENU */
+.navbar {
+   position: absolute;
+   top: 0;
+   left: 0;
+   width: 100%;
+   padding: 25px 0;
+   background-color: rgba(30, 20, 20, 0.65);
+   z-index: 10;
+}
+.nav-container {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+}
+.logo {
+   color: #ffc800;
+   font-family: 'Kaushan Script', cursive;
+   font-size: 25px;
+   text-decoration: none;
+}
+.nav-menu {
+   display: flex;
+   list-style: none;
+   gap: 30px;
+}
+.nav-menu a {
+   text-decoration: none;
+   color: white;
+   font-size: 13px;
+   font-weight: bold;
+   transition: 0.3s;
+}
+.nav-menu a:hover {
+   color: #ffc800;
+}
+/* GŁÓWNE ZDJĘCIE */
+.hero {
+   height: 720px;
+   background-image:
+       url("https://startbootstrap.github.io/startbootstrap-agency/assets/img/header-bg.jpg");
+   background-size: cover;
+   background-position: center;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   text-align: center;
+   color: white;
+}
+.hero-content {
+   margin-top: 40px;
+}
+.welcome {
+   font-family: 'Roboto Slab', serif;
+   font-style: italic;
+   font-size: 27px;
+   margin-bottom: 25px;
+}
+.hero h1 {
+   font-size: 55px;
+   font-weight: 800;
+   margin-bottom: 45px;
+}
+.main-button {
+   display: inline-block;
+   background-color: #ffc800;
+   color: white;
+   text-decoration: none;
+   border: none;
+   padding: 20px 35px;
+   border-radius: 4px;
+   font-size: 14px;
+   font-weight: bold;
+   cursor: pointer;
+   transition: 0.3s;
+}
+.main-button:hover {
+   background-color: #e6b400;
+}
+/* WSZYSTKIE SEKCJE */
+.section {
+   padding: 100px 0;
+}
+.section-heading {
+   text-align: center;
+   margin-bottom: 70px;
+}
+.section-heading h2 {
+   font-size: 38px;
+   font-weight: 800;
+   margin-bottom: 12px;
+}
+.section-heading p {
+   font-family: 'Roboto Slab', serif;
+   font-style: italic;
+   color: #777;
+   font-size: 16px;
+}
+
+/* SERVICES */
+.services-container {
+   display: grid;
+   grid-template-columns: repeat(3, 1fr);
+   gap: 35px;
+   text-align: center;
+}
+.service-icon {
+   width: 125px;
+   height: 125px;
+   background-color: #ffc800;
+   border-radius: 50%;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   margin: 0 auto 20px;
+   color: white;
+   font-size: 55px;
+}
+.service h3 {
+   font-size: 22px;
+   margin-bottom: 15px;
+}
+.service p {
+   color: #777;
+   font-family: 'Roboto Slab', serif;
+   line-height: 1.8;
+   font-size: 15px;
+}
+/* PORTFOLIO */
+.portfolio {
+   background-color: #f7f7f7;
+}
+.portfolio-container {
+   display: grid;
+   grid-template-columns: repeat(3, 1fr);
+   gap: 30px;
+}
+.portfolio-item {
+   background-color: white;
+   text-align: center;
+   padding-bottom: 25px;
+}
+.portfolio-item img {
+   width: 100%;
+   height: 290px;
+   object-fit: cover;
+   display: block;
+   margin-bottom: 25px;
+   transition: 0.3s;
+}
+.portfolio-item img:hover {
+   opacity: 0.8;
+}
+.portfolio-item h3 {
+   font-size: 23px;
+   margin-bottom: 8px;
+}
+.portfolio-item p {
+   font-family: 'Roboto Slab', serif;
+   font-style: italic;
+   color: #777;
+}
